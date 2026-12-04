@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Daily security news, threat research and actively exploited vulnerabilities, collected automatically. Weekly analysis written by me.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:">
+<meta name="referrer" content="no-referrer">
+<title>2026-12-04 · Threat digest</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="../index.html">Threat digest</a>
+  <nav>
+    <a href="../index.html">Today</a>
+    <a href="../recent.html">Last 7 days</a>
+    <a href="../archive/index.html">Archive</a>
+    <a href="../weekly/index.html">Weekly analysis</a>
+    <a href="../about.html">About</a>
+  </nav>
+</header>
+<main>
+<h1>Friday, December 4, 2026</h1>
+<p class="muted">Last updated Dec 4, 2:42 PM · collected automatically <span id="new-since"></span></p>
+<section class="stats">
+  <div class="stat"><span>Stories</span><strong>59</strong><small>67 articles</small></div>
+  <div class="stat"><span>Research reports</span><strong>7</strong></div>
+  <div class="stat"><span>Newly exploited (KEV)</span><strong class="danger">9</strong><small>last 7 days</small></div>
+  <div class="stat"><span>Watchlist hits</span><strong class="warning">5</strong></div>
+</section>
+<h2>Actively exploited <span class="h-count">9</span></h2>
+<p class="muted">From the CISA Known Exploited Vulnerabilities catalog, added in the last 7 days.</p>
+<ul class="list" id="kev-list"><li class="card kev" data-watch="0" data-search="cve-2026-80326 ping identity pingidm ping identity pingidm improper preservation of permissions vulnerability">
+  <div class="row"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-80326" rel="noopener noreferrer">CVE-2026-80326</a>
+  <span class="muted">added 2026-12-04 · fix by 2026-12-07</span></div>
+  <div class="title">Ping Identity PingIDM Improper Preservation of Permissions Vulnerability</div>
+  <p class="desc">Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.</p>
+  <div class="badges"></div>
+</li><li class="card kev" data-watch="0" data-search="cve-2026-80325 ping identity pingidm ping identity pingidm incorrect permission assignment for critical resource vulnerability">
+  <div class="row"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-80325" rel="noopener noreferrer">CVE-2026-80325</a>
+  <span class="muted">added 2026-12-04 · fix by 2026-12-07</span></div>
+  <div class="title">Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability</div>
+  <p class="desc">Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.</p>
+  <div class="badges"></div>
+</li><li class="card kev" data-watch="0" data-search="cve-2026-139934 microsoft azure api management (apim) microsoft azure api management incorrect authorization vulnerability">
+  <div class="row"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-139934" rel="noopener noreferrer">CVE-2026-139934</a>
+  <span class="muted">added 2026-12-04 · fix by 2026-12-07</span></div>
+  <div class="title">Microsoft Azure API Management Incorrect Authorization Vulnerability</div>
+  <p class="desc">Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.</p>
+  <div class="badges"></div>
+</li></ul>
+<details class="more"><summary>Show 6 more</summary><ul class="list"><li class="card kev" data-watch="0" data-search="cve-2026-87887 acronis acronis backup acronis acronis backup incorrect authorization vulnerability">
+  <div class="row"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-87887" rel="noopener noreferrer">CVE-2026-87887</a>
+  <span class="muted">added 2026-12-03 · fix by 2026-12-17</span></div>
+  <div class="title">Acronis Acronis Backup Incorrect Authorization Vulnerability</div>
+  <p class="desc">Acronis Backup plugin for cPanel &amp; WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.</p>
+  <div class="badges"></div>
+</li><li class="card kev" data-watch="0" data-search="cve-2026-61500 rejetto http file server (hfs) rejetto http file server (hfs) use of cryptographically weak pseudo-random number generator (prng) vulnerability">
+  <div class="row"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-61500" rel="noopener noreferrer">CVE-2026-61500</a>
+  <span class="muted">added 2026-11-30 · fix by 2026-12-03</span></div>
+  <div class="title">Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability</div>
+  <p class="desc">Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.</p>
+  <div class="badges"></div>
+</li><li class="card kev" data-watch="0" data-search="cve-2026-125160 typo3 typo3 cms typo3 cms information disclosure vulnerability">
+  <div class="row"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-125160" rel="noopener noreferrer">CVE-2026-125160</a>
+  <span class="muted">added 2026-11-30 · fix by 2026-12-14</span></div>
+  <div class="title">TYPO3 CMS Information Disclosure Vulnerability</div>
+  <p class="desc">TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.</p>
+  <div class="badges"></div>
+</li><li class="card kev" data-watch="0" data-search="cve-2026-136716 drupal core drupal core improper check for unusual or exceptional conditions vulnerability">
+  <div class="row"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-136716" rel="noopener noreferrer">CVE-2026-136716</a>
+  <span class="muted">added 2026-11-27 · fix by 2026-11-30</span></div>
+  <div class="title">Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability</div>
+  <p class="desc">Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.</p>
+  <div class="badges"></div>
+</li><li class="card kev" data-watch="0" data-search="cve-2026-129243 osgeo geoserver osgeo geoserver incorrect authorization vulnerability">
+  <div class="row"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-129243" rel="noopener noreferrer">CVE-2026-129243</a>
+  <span class="muted">added 2026-11-27 · fix by 2026-11-30</span></div>
+  <div class="title">OSGeo GeoServer Incorrect Authorization Vulnerability</div>
+  <p class="desc">GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.</p>
+  <div class="badges"></div>
+</li><li class="card kev" data-watch="0" data-search="cve-2026-120705 osgeo geoserver osgeo geoserver xml injection vulnerability">
+  <div class="row"><a class="mono" href="https://nvd.nist.gov/vuln/detail/CVE-2026-120705" rel="noopener noreferrer">CVE-2026-120705</a>
+  <span class="muted">added 2026-11-27 · fix by 2026-11-30</span></div>
+  <div class="title">OSGeo GeoServer XML Injection Vulnerability</div>
+  <p class="desc">OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.</p>
+  <div class="badges"></div>
+</li></ul></details>
+<section class="filter-panel" id="filters" hidden aria-label="Filters">
+  <div class="filter-row">
+    <label for="profile-select" class="group-label">Profile</label>
+    <select id="profile-select"></select>
+    <input type="search" id="filter-search" placeholder="Search, for example fortinet" aria-label="Search stories">
+  </div>
+  <div class="filter-row">
+    <label class="inline"><input type="checkbox" id="filter-watch"> Watchlist only</label>
+    <label class="inline"><input type="checkbox" id="compact-view"> Compact view</label>
+    <span class="spacer"></span>
+    <button type="button" id="copy-link">Copy link</button>
+    <button type="button" id="clear-filters">Clear filters</button>
+    <button type="button" id="profile-delete" hidden>Delete profile</button>
+  </div>
+  <details id="more-filters">
+    <summary>Topics, sectors, regulations and source types <span id="active-summary" class="muted"></span></summary>
+    <div class="filter-body">
+      <span class="inline match" role="radiogroup" aria-label="Match mode">Show stories that match
+        <label class="inline"><input type="radio" name="match" value="any" checked> any filter</label>
+        <label class="inline"><input type="radio" name="match" value="all"> every group</label>
+      </span>
+      <div class="chip-group"><span class="group-label">Topics</span><div class="chips"><button type="button" class="chip" data-group="topics" data-value="ransomware" aria-pressed="false">ransomware <span class="count">3</span></button><button type="button" class="chip" data-group="topics" data-value="phishing" aria-pressed="false">phishing <span class="count">2</span></button><button type="button" class="chip" data-group="topics" data-value="cloud/M365" aria-pressed="false">cloud/M365 <span class="count">1</span></button><button type="button" class="chip" data-group="topics" data-value="vulnerability" aria-pressed="false">vulnerability <span class="count">16</span></button><button type="button" class="chip" data-group="topics" data-value="data breach" aria-pressed="false">data breach <span class="count">4</span></button><button type="button" class="chip" data-group="topics" data-value="malware" aria-pressed="false">malware <span class="count">5</span></button><button type="button" class="chip" data-group="topics" data-value="identity" aria-pressed="false">identity <span class="count">7</span></button><button type="button" class="chip" data-group="topics" data-value="AI" aria-pressed="false">AI <span class="count">3</span></button><button type="button" class="chip" data-group="topics" data-value="nation-state" aria-pressed="false">nation-state <span class="count">2</span></button></div></div><div class="chip-group"><span class="group-label">Sectors</span><div class="chips"><button type="button" class="chip" data-group="sectors" data-value="healthcare" aria-pressed="false">healthcare <span class="count">7</span></button><button type="button" class="chip" data-group="sectors" data-value="finance" aria-pressed="false">finance <span class="count">2</span></button><button type="button" class="chip empty" data-group="sectors" data-value="retail/e-commerce" aria-pressed="false">retail/e-commerce <span class="count">0</span></button><button type="button" class="chip" data-group="sectors" data-value="education" aria-pressed="false">education <span class="count">1</span></button><button type="button" class="chip" data-group="sectors" data-value="government" aria-pressed="false">government <span class="count">6</span></button><button type="button" class="chip" data-group="sectors" data-value="critical infrastructure" aria-pressed="false">critical infrastructure <span class="count">3</span></button><button type="button" class="chip" data-group="sectors" data-value="manufacturing" aria-pressed="false">manufacturing <span class="count">2</span></button></div></div><div class="chip-group"><span class="group-label">Regulations and standards</span><div class="chips"><button type="button" class="chip" data-group="regulations" data-value="HIPAA" aria-pressed="false">HIPAA <span class="count">4</span></button><button type="button" class="chip empty" data-group="regulations" data-value="PCI DSS" aria-pressed="false">PCI DSS <span class="count">0</span></button><button type="button" class="chip empty" data-group="regulations" data-value="GDPR" aria-pressed="false">GDPR <span class="count">0</span></button><button type="button" class="chip empty" data-group="regulations" data-value="SEC disclosure" aria-pressed="false">SEC disclosure <span class="count">0</span></button><button type="button" class="chip empty" data-group="regulations" data-value="NIST / CMMC / FedRAMP" aria-pressed="false">NIST / CMMC / FedRAMP <span class="count">0</span></button><button type="button" class="chip empty" data-group="regulations" data-value="ISO 27001 / SOC 2" aria-pressed="false">ISO 27001 / SOC 2 <span class="count">0</span></button><button type="button" class="chip empty" data-group="regulations" data-value="NIS2 / DORA" aria-pressed="false">NIS2 / DORA <span class="count">0</span></button><button type="button" class="chip empty" data-group="regulations" data-value="privacy laws (US)" aria-pressed="false">privacy laws (US) <span class="count">0</span></button><button type="button" class="chip empty" data-group="regulations" data-value="breach notification" aria-pressed="false">breach notification <span class="count">0</span></button></div></div><div class="chip-group"><span class="group-label">Source type</span><div class="chips"><button type="button" class="chip" data-group="types" data-value="news" aria-pressed="false">News <span class="count">58</span></button><button type="button" class="chip" data-group="types" data-value="research" aria-pressed="false">Threat research <span class="count">7</span></button><button type="button" class="chip" data-group="types" data-value="government" aria-pressed="false">Government <span class="count">0</span></button><button type="button" class="chip" data-group="types" data-value="analysis" aria-pressed="false">Analysis <span class="count">1</span></button></div></div>
+      <div class="filter-row">
+        <input type="text" id="profile-name" maxlength="60" placeholder="Name this filter set, for example Healthcare SOC" aria-label="Profile name">
+        <button type="button" id="profile-save">Save as profile</button>
+      </div>
+      <p class="hint">Saved profiles are stored in this browser only. Use "Copy link" to open the same filters on another device.
+      Sector and regulation tags are keyword-based hints, not a compliance assessment.</p>
+    </div>
+  </details>
+  <span id="profile-msg" class="msg" role="status"></span>
+</section>
+<p id="filter-status" class="muted" role="status"></p>
+<h2>Headlines <span class="h-count">59</span></h2>
+<ul class="list" id="headlines"><li class="card item" data-topics="vulnerability" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="critical jetbrains teamcity flaw exploited to hijack build agents bleepingcomputer" data-published="2026-12-04T19:18:19+00:00">
+  <a class="title" href="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/" rel="noopener noreferrer">Critical JetBrains TeamCity flaw exploited to hijack build agents</a>
+  <div class="meta">BleepingComputer · News · Dec 4, 2:18 PM </div>
+  
+  <div class="badges"><span class="badge tag">vulnerability</span></div>
+</li><li class="card item watched" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="1" data-search="google chrome to block ecdsa p-256 ca certs amid cryptography warnings bleepingcomputer" data-published="2026-12-04T18:09:49+00:00">
+  <a class="title" href="https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/" rel="noopener noreferrer">Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings</a>
+  <div class="meta">BleepingComputer · News · Dec 4, 1:09 PM </div>
+  
+  <div class="badges"><span class="badge watch">chrome</span></div>
+</li><li class="card item" data-topics="data breach" data-sectors="healthcare" data-regulations="HIPAA" data-type="news" data-watch="0" data-search="mid michigan medical billing service settles class action data breach lawsuit the hipaa journal" data-published="2026-12-04T17:56:35+00:00">
+  <a class="title" href="https://www.hipaajournal.com/mid-michigan-medical-billing-service-data-breach-settlement/" rel="noopener noreferrer">Mid Michigan Medical Billing Service Settles Class Action Data Breach Lawsuit</a>
+  <div class="meta">The HIPAA Journal · News · Dec 4, 12:56 PM </div>
+  
+  <div class="badges"><span class="badge tag">data breach</span><span class="badge sector">healthcare</span><span class="badge reg">HIPAA</span></div>
+</li><li class="card item" data-topics="" data-sectors="healthcare" data-regulations="HIPAA" data-type="news" data-watch="0" data-search="paubox hosts online conference solely for healthcare ai agents the hipaa journal" data-published="2026-12-04T17:31:17+00:00">
+  <a class="title" href="https://www.hipaajournal.com/paubox-no-humans-allowed-conference/" rel="noopener noreferrer">Paubox Hosts Online Conference Solely for Healthcare AI Agents</a>
+  <div class="meta">The HIPAA Journal · News · Dec 4, 12:31 PM </div>
+  
+  <div class="badges"><span class="badge sector">healthcare</span><span class="badge reg">HIPAA</span></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="doj issues guidance on corporate use of ai, saying it will not be a ‘general regulator’ of deployment the record" data-published="2026-12-04T17:30:00+00:00">
+  <a class="title" href="https://therecord.media/artificial-intelligence-doj-regulation" rel="noopener noreferrer">DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment</a>
+  <div class="meta">The Record · News · Dec 4, 12:30 PM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="identity" data-sectors="finance" data-regulations="" data-type="news" data-watch="0" data-search="doordash says ai tools used to steal user data the record" data-published="2026-12-04T16:47:00+00:00">
+  <a class="title" href="https://therecord.media/doordash-data-breach-used-ai-tools" rel="noopener noreferrer">DoorDash says AI tools used to steal user data</a>
+  <div class="meta">The Record · News · Dec 4, 11:47 AM </div>
+  
+  <div class="badges"><span class="badge tag">identity</span><span class="badge sector">finance</span></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="november&#x27;s outages are a resilience wake-up call dark reading" data-published="2026-12-04T16:25:19+00:00">
+  <a class="title" href="https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call" rel="noopener noreferrer">November&#x27;s Outages Are a Resilience Wake-up Call</a>
+  <div class="meta">Dark Reading · News · Dec 4, 11:25 AM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="malware" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="hackers target russia and belarus with eagerbee backdoor featuring 52-command spy plugin the hacker news" data-published="2026-12-04T16:16:11+00:00">
+  <a class="title" href="https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html" rel="noopener noreferrer">Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin</a>
+  <div class="meta">The Hacker News · News · Dec 4, 11:16 AM </div>
+  
+  <div class="badges"><span class="badge tag">malware</span></div>
+</li><li class="card item" data-topics="vulnerability" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="in other news: exploited veeam bugs, ai-assisted linux hacking, plc2shell vulnerabilities securityweek" data-published="2026-12-04T15:13:53+00:00">
+  <a class="title" href="https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/" rel="noopener noreferrer">In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities</a>
+  <div class="meta">SecurityWeek · News · Dec 4, 10:13 AM </div>
+  
+  <div class="badges"><span class="badge tag">vulnerability</span></div>
+</li><li class="card item" data-topics="AI" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="vibe hacking: ai lowers the bar for tinkerers and attackers bleepingcomputer" data-published="2026-12-04T15:00:10+00:00">
+  <a class="title" href="https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/" rel="noopener noreferrer">Vibe hacking: AI lowers the bar for tinkerers and attackers</a>
+  <div class="meta">BleepingComputer · News · Dec 4, 10:00 AM </div>
+  
+  <div class="badges"><span class="badge tag">AI</span></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="texas investigating cyberattack on state environmental agency the record" data-published="2026-12-04T15:00:00+00:00">
+  <a class="title" href="https://therecord.media/texas-cyberattack-environmental-outage" rel="noopener noreferrer">Texas investigating cyberattack on state environmental agency</a>
+  <div class="meta">The Record · News · Dec 4, 10:00 AM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="who&#x27;s responsible for the ai agents running in your network? dark reading" data-published="2026-12-04T15:00:00+00:00">
+  <a class="title" href="https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network" rel="noopener noreferrer">Who&#x27;s Responsible for the AI Agents Running in Your Network?</a>
+  <div class="meta">Dark Reading · News · Dec 4, 10:00 AM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item watched" data-topics="malware" data-sectors="" data-regulations="" data-type="news" data-watch="1" data-search="hackers use 820 youtube videos to spread roblox-themed malware bleepingcomputer" data-published="2026-12-04T14:15:23+00:00">
+  <a class="title" href="https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/" rel="noopener noreferrer">Hackers use 820 YouTube videos to spread Roblox-themed malware</a>
+  <div class="meta">BleepingComputer · News · Dec 4, 9:15 AM </div>
+  
+  <div class="badges"><span class="badge tag">malware</span><span class="badge watch">chrome</span></div>
+</li><li class="card item" data-topics="" data-sectors="government" data-regulations="" data-type="news" data-watch="0" data-search="pressure mounts for pqc migration as ai finds cracks in cryptographic armor dark reading" data-published="2026-12-04T14:14:58+00:00">
+  <a class="title" href="https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor" rel="noopener noreferrer">Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor</a>
+  <div class="meta">Dark Reading · News · Dec 4, 9:14 AM </div>
+  
+  <div class="badges"><span class="badge sector">government</span></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="polish public health institute restricts it access after cyber incident the record" data-published="2026-12-04T14:13:00+00:00">
+  <a class="title" href="https://therecord.media/polish-national-public-health-institute-cyber-disruption" rel="noopener noreferrer">Polish public health institute restricts IT access after cyber incident</a>
+  <div class="meta">The Record · News · Dec 4, 9:13 AM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item watched" data-topics="vulnerability" data-sectors="" data-regulations="" data-type="news" data-watch="1" data-search="chrome to ditch widely used cryptography as rumors of ‘break’ circulate the record" data-published="2026-12-04T14:00:00+00:00">
+  <a class="title" href="https://therecord.media/cryptography-google-chrome-security" rel="noopener noreferrer">Chrome to ditch widely used cryptography as rumors of ‘break’ circulate</a>
+  <div class="meta">The Record · News · Dec 4, 9:00 AM </div>
+  
+  <div class="badges"><span class="badge tag">vulnerability</span><span class="badge watch">chrome</span></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="industry reactions to ai-driven encryption warnings: feedback friday securityweek" data-published="2026-12-04T13:18:36+00:00">
+  <a class="title" href="https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/" rel="noopener noreferrer">Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday</a>
+  <div class="meta">SecurityWeek · News · Dec 4, 8:18 AM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="vulnerability" data-sectors="healthcare" data-regulations="" data-type="news" data-watch="0" data-search="openemr healthcare software bugs exploited for credential theft bleepingcomputer" data-published="2026-12-04T13:05:24+00:00">
+  <a class="title" href="https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/" rel="noopener noreferrer">OpenEMR healthcare software bugs exploited for credential theft</a>
+  <div class="meta">BleepingComputer · News · Dec 4, 8:05 AM </div>
+  
+  <div class="badges"><span class="badge tag">vulnerability</span><span class="badge sector">healthcare</span></div>
+</li><li class="card item" data-topics="" data-sectors="manufacturing" data-regulations="" data-type="analysis" data-watch="0" data-search="detecting police cars using wi-fi and bluetooth schneier on security" data-published="2026-12-04T12:02:30+00:00">
+  <a class="title" href="https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html" rel="noopener noreferrer">Detecting Police Cars Using Wi-Fi and Bluetooth</a>
+  <div class="meta">Schneier on Security · Analysis · Dec 4, 7:02 AM </div>
+  
+  <div class="badges"><span class="badge sector">manufacturing</span></div>
+</li><li class="card item" data-topics="nation-state" data-sectors="government" data-regulations="" data-type="news" data-watch="0" data-search="github commit history exposes 80,409 espionage commands from chinese-speaking hackers the hacker news" data-published="2026-12-04T12:02:04+00:00">
+  <a class="title" href="https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html" rel="noopener noreferrer">GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers</a>
+  <div class="meta">The Hacker News · News · Dec 4, 7:02 AM </div>
+  
+  <div class="badges"><span class="badge tag">nation-state</span><span class="badge sector">government</span></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="doordash user information compromised in ai-assisted attack securityweek" data-published="2026-12-04T11:50:11+00:00">
+  <a class="title" href="https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/" rel="noopener noreferrer">DoorDash User Information Compromised in AI-Assisted Attack</a>
+  <div class="meta">SecurityWeek · News · Dec 4, 6:50 AM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="alibaba cloud got caught prompt-injecting ai agents with requests for sensitive local data the hacker news" data-published="2026-12-04T11:36:14+00:00">
+  <a class="title" href="https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html" rel="noopener noreferrer">Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data</a>
+  <div class="meta">The Hacker News · News · Dec 4, 6:36 AM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="data breach|identity" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="acquia data breach puts customer credentials at risk securityweek" data-published="2026-12-04T11:34:01+00:00">
+  <a class="title" href="https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/" rel="noopener noreferrer">Acquia Data Breach Puts Customer Credentials at Risk</a>
+  <div class="meta">SecurityWeek · News · Dec 4, 6:34 AM </div>
+  
+  <div class="badges"><span class="badge tag">data breach</span><span class="badge tag">identity</span></div>
+</li><li class="card item" data-topics="AI" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="artex was taken down but 7,596 new consoles showed up anyway the hacker news" data-published="2026-12-04T11:01:47+00:00">
+  <a class="title" href="https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html" rel="noopener noreferrer">ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway</a>
+  <div class="meta">The Hacker News · News · Dec 4, 6:01 AM </div>
+  
+  <div class="badges"><span class="badge tag">AI</span></div>
+</li><li class="card item" data-topics="" data-sectors="healthcare" data-regulations="HIPAA" data-type="news" data-watch="0" data-search="electrostim medical services pays $100,000 to resolve hipaa case the hipaa journal" data-published="2026-12-04T10:55:59+00:00">
+  <a class="title" href="https://www.hipaajournal.com/electrostim-medical-services-hipaa-penalty/" rel="noopener noreferrer">Electrostim Medical Services Pays $100,000 to Resolve HIPAA Case</a>
+  <div class="meta">The HIPAA Journal · News · Dec 4, 5:55 AM </div>
+  
+  <div class="badges"><span class="badge sector">healthcare</span><span class="badge reg">HIPAA</span></div>
+</li><li class="card item" data-topics="vulnerability" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="jetbrains teamcity vulnerability exploited one day after disclosure securityweek" data-published="2026-12-04T10:51:24+00:00">
+  <a class="title" href="https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/" rel="noopener noreferrer">JetBrains TeamCity Vulnerability Exploited One Day After Disclosure</a>
+  <div class="meta">SecurityWeek · News · Dec 4, 5:51 AM </div>
+  
+  <div class="badges"><span class="badge tag">vulnerability</span></div>
+</li><li class="card item" data-topics="vulnerability" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="hackers now exploiting critical veeam flaws patched in august bleepingcomputer" data-published="2026-12-04T10:50:25+00:00">
+  <a class="title" href="https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/" rel="noopener noreferrer">Hackers now exploiting critical Veeam flaws patched in August</a>
+  <div class="meta">BleepingComputer · News · Dec 4, 5:50 AM </div>
+  
+  <div class="badges"><span class="badge tag">vulnerability</span></div>
+</li><li class="card item" data-topics="ransomware" data-sectors="government|critical infrastructure" data-regulations="" data-type="news" data-watch="0" data-search="uk advances targeted ransomware payment ban securityweek" data-published="2026-12-04T10:42:06+00:00">
+  <a class="title" href="https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/" rel="noopener noreferrer">UK Advances Targeted Ransomware Payment Ban</a>
+  <div class="meta">SecurityWeek · News · Dec 4, 5:42 AM </div>
+  
+  <div class="badges"><span class="badge tag">ransomware</span><span class="badge sector">government</span><span class="badge sector">critical infrastructure</span></div>
+</li><li class="card item watched" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="1" data-search="google chrome to distrust p-256 ca keys in march 2027 amid growing cryptography concerns the hacker news" data-published="2026-12-04T09:56:39+00:00">
+  <a class="title" href="https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html" rel="noopener noreferrer">Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns</a>
+  <div class="meta">The Hacker News · News · Dec 4, 4:56 AM </div>
+  
+  <div class="badges"><span class="badge watch">chrome</span></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="meta faces massive eu fine over facebook, instagram scam ads bleepingcomputer" data-published="2026-12-04T09:44:22+00:00">
+  <a class="title" href="https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/" rel="noopener noreferrer">Meta faces massive EU fine over Facebook, Instagram scam ads</a>
+  <div class="meta">BleepingComputer · News · Dec 4, 4:44 AM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="AI" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="f5 bets $700 million on ai agent security with zenity deal securityweek" data-published="2026-12-04T08:54:17+00:00">
+  <a class="title" href="https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/" rel="noopener noreferrer">F5 Bets $700 Million on AI Agent Security With Zenity Deal</a>
+  <div class="meta">SecurityWeek · News · Dec 4, 3:54 AM </div>
+  
+  <div class="badges"><span class="badge tag">AI</span></div>
+</li><li class="card item" data-topics="data breach" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="woolworths discloses data breach affecting up to 14 million australians bleepingcomputer" data-published="2026-12-04T08:38:40+00:00">
+  <a class="title" href="https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/" rel="noopener noreferrer">Woolworths discloses data breach affecting up to 14 million Australians</a>
+  <div class="meta">BleepingComputer · News · Dec 4, 3:38 AM </div>
+  
+  <div class="badges"><span class="badge tag">data breach</span></div>
+</li><li class="card item" data-topics="vulnerability" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="another acronis backup plugin zero-day exploited in attacks securityweek" data-published="2026-12-04T08:02:45+00:00">
+  <a class="title" href="https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/" rel="noopener noreferrer">Another Acronis Backup Plugin Zero-Day Exploited in Attacks</a>
+  <div class="meta">SecurityWeek · News · Dec 4, 3:02 AM </div>
+  
+  <div class="badges"><span class="badge tag">vulnerability</span></div>
+</li><li class="card item" data-topics="vulnerability" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="hackers exploit new acronis backup vulnerability in the wild bleepingcomputer" data-published="2026-12-04T07:37:14+00:00">
+  <a class="title" href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/" rel="noopener noreferrer">Hackers exploit new Acronis Backup vulnerability in the wild</a>
+  <div class="meta">BleepingComputer · News · Dec 4, 2:37 AM </div>
+  
+  <div class="badges"><span class="badge tag">vulnerability</span></div>
+</li><li class="card item" data-topics="vulnerability|identity" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="new unpatched zimbra flaw lets hackers keep mailbox access even after password resets the hacker news" data-published="2026-12-04T07:26:58+00:00">
+  <a class="title" href="https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html" rel="noopener noreferrer">New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets</a>
+  <div class="meta">The Hacker News · News · Dec 4, 2:26 AM </div>
+  
+  <div class="badges"><span class="badge tag">vulnerability</span><span class="badge tag">identity</span></div>
+</li><li class="card item" data-topics="ransomware" data-sectors="healthcare|finance|education|government|critical infrastructure" data-regulations="" data-type="news" data-watch="0" data-search="u.k. to ban hospitals, schools, and critical infrastructure from paying ransomware gangs the hacker news" data-published="2026-12-04T07:08:57+00:00">
+  <a class="title" href="https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html" rel="noopener noreferrer">U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs</a>
+  <div class="meta">The Hacker News · News · Dec 4, 2:08 AM </div>
+  
+  <div class="badges"><span class="badge tag">ransomware</span><span class="badge sector">healthcare</span><span class="badge sector">finance</span><span class="badge sector">education</span><span class="badge sector">government</span><span class="badge sector">critical infrastructure</span></div>
+</li><li class="card item" data-topics="vulnerability" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="hackers target acronis backup plugin for cpanel and whm in active exploitation campaign the hacker news" data-published="2026-12-04T04:19:14+00:00">
+  <a class="title" href="https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html" rel="noopener noreferrer">Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign</a>
+  <div class="meta">The Hacker News · News · Dec 3, 11:19 PM </div>
+  
+  <div class="badges"><span class="badge tag">vulnerability</span></div>
+</li><li class="card item" data-topics="data breach" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="doordash discloses data breach caused by ai-powered cyberattack bleepingcomputer" data-published="2026-12-04T01:08:48+00:00">
+  <a class="title" href="https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/" rel="noopener noreferrer">DoorDash discloses data breach caused by AI-powered cyberattack</a>
+  <div class="meta">BleepingComputer · News · Dec 3, 8:08 PM </div>
+  
+  <div class="badges"><span class="badge tag">data breach</span></div>
+</li><li class="card item" data-topics="" data-sectors="government|critical infrastructure" data-regulations="" data-type="news" data-watch="0" data-search="water utilities face expertise, funding drought while regulators debate fixes dark reading" data-published="2026-12-03T22:51:31+00:00">
+  <a class="title" href="https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought" rel="noopener noreferrer">Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes</a>
+  <div class="meta">Dark Reading · News · Dec 3, 5:51 PM </div>
+  
+  <div class="badges"><span class="badge sector">government</span><span class="badge sector">critical infrastructure</span></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="the nsa&#x27;s six steps to prepare for post-quantum cryptography ars technica security" data-published="2026-12-03T22:46:16+00:00">
+  <a class="title" href="https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/" rel="noopener noreferrer">The NSA&#x27;s six steps to prepare for post-quantum cryptography</a>
+  <div class="meta">Ars Technica Security · News · Dec 3, 5:46 PM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="" data-sectors="healthcare" data-regulations="" data-type="news" data-watch="0" data-search="game consoles, smartwatches lurk on critical networks dark reading" data-published="2026-12-03T22:27:31+00:00">
+  <a class="title" href="https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks" rel="noopener noreferrer">Game Consoles, Smartwatches Lurk on Critical Networks</a>
+  <div class="meta">Dark Reading · News · Dec 3, 5:27 PM </div>
+  
+  <div class="badges"><span class="badge sector">healthcare</span></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="fake meta ads manager apps in app store stole facebook accounts bleepingcomputer" data-published="2026-12-03T22:14:03+00:00">
+  <a class="title" href="https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/" rel="noopener noreferrer">Fake Meta Ads Manager apps in App Store stole Facebook accounts</a>
+  <div class="meta">BleepingComputer · News · Dec 3, 5:14 PM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="cloud/M365" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="aws announces new continuum capabilities to boost ai security dark reading" data-published="2026-12-03T21:47:22+00:00">
+  <a class="title" href="https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent" rel="noopener noreferrer">AWS Announces New Continuum Capabilities to Boost AI Security</a>
+  <div class="meta">Dark Reading · News · Dec 3, 4:47 PM </div>
+  
+  <div class="badges"><span class="badge tag">cloud/M365</span></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="american bar association battles ai-powered cyberattack bleepingcomputer" data-published="2026-12-03T21:39:06+00:00">
+  <a class="title" href="https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/" rel="noopener noreferrer">American Bar Association battles AI-powered cyberattack</a>
+  <div class="meta">BleepingComputer · News · Dec 3, 4:39 PM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="uk to ban ransom payments &amp; mandate incident reporting dark reading" data-published="2026-12-03T21:23:04+00:00">
+  <a class="title" href="https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting" rel="noopener noreferrer">UK to Ban Ransom Payments &amp; Mandate Incident Reporting</a>
+  <div class="meta">Dark Reading · News · Dec 3, 4:23 PM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="vulnerability" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="critical vbulletin flaw lets attackers run commands without logging in bleepingcomputer" data-published="2026-12-03T21:04:26+00:00">
+  <a class="title" href="https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/" rel="noopener noreferrer">Critical vBulletin flaw lets attackers run commands without logging in</a>
+  <div class="meta">BleepingComputer · News · Dec 3, 4:04 PM </div>
+  
+  <div class="badges"><span class="badge tag">vulnerability</span></div>
+</li><li class="card item" data-topics="" data-sectors="government" data-regulations="" data-type="news" data-watch="0" data-search="what we missed: 1password breached via github account dark reading" data-published="2026-12-03T20:50:06+00:00">
+  <a class="title" href="https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account" rel="noopener noreferrer">What We Missed: 1Password Breached Via GitHub Account</a>
+  <div class="meta">Dark Reading · News · Dec 3, 3:50 PM </div>
+  
+  <div class="badges"><span class="badge sector">government</span></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="nsa advises immediate transition to quantum-safe crypto. what you should know. ars technica security" data-published="2026-12-03T19:28:02+00:00">
+  <a class="title" href="https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/" rel="noopener noreferrer">NSA advises immediate transition to quantum-safe crypto. What you should know.</a>
+  <div class="meta">Ars Technica Security · News · Dec 3, 2:28 PM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item grouped" data-topics="vulnerability|identity" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="critical 21-year-old linux flaw lets hackers bypass ipv6 firewall rules bleepingcomputer critical 21-year-old linux kernel flaw lets attackers bypass firewalls with crafted ipv6 packets the hacker news" data-published="2026-12-03T19:21:39+00:00">
+  <a class="title" href="https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/" rel="noopener noreferrer">Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules</a>
+  <div class="meta">BleepingComputer · News · Dec 3, 1:23 PM <span class="sources-count">2 sources</span></div>
+  <div class="also">Also covered by <a href="https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html" rel="noopener noreferrer" title="Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets">The Hacker News</a></div>
+  <div class="badges"><span class="badge tag">vulnerability</span><span class="badge tag">identity</span></div>
+</li><li class="card item" data-topics="vulnerability|identity" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="threatsday: ai attacks hit 100+ firms, gpu root exploit, hackers hack hackers + 17 more stories the hacker news" data-published="2026-12-03T17:45:35+00:00">
+  <a class="title" href="https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html" rel="noopener noreferrer">ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories</a>
+  <div class="meta">The Hacker News · News · Dec 3, 12:45 PM </div>
+  
+  <div class="badges"><span class="badge tag">vulnerability</span><span class="badge tag">identity</span></div>
+</li><li class="card item" data-topics="vulnerability|identity" data-sectors="manufacturing" data-regulations="" data-type="news" data-watch="0" data-search="critical codesys flaw lets hackers take over industrial controllers without a password the hacker news" data-published="2026-12-03T17:43:10+00:00">
+  <a class="title" href="https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html" rel="noopener noreferrer">Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password</a>
+  <div class="meta">The Hacker News · News · Dec 3, 12:43 PM </div>
+  
+  <div class="badges"><span class="badge tag">vulnerability</span><span class="badge tag">identity</span><span class="badge sector">manufacturing</span></div>
+</li><li class="card item" data-topics="malware" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="8 malicious pypi packages use python dependencies as keys to unlock hidden malware the hacker news" data-published="2026-12-03T17:24:41+00:00">
+  <a class="title" href="https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html" rel="noopener noreferrer">8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware</a>
+  <div class="meta">The Hacker News · News · Dec 3, 12:24 PM </div>
+  
+  <div class="badges"><span class="badge tag">malware</span></div>
+</li><li class="card item watched" data-topics="malware" data-sectors="" data-regulations="" data-type="news" data-watch="1" data-search="fake mcp servers on github target claude and cursor users with crypto-stealing malware the hacker news" data-published="2026-12-03T17:04:49+00:00">
+  <a class="title" href="https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html" rel="noopener noreferrer">Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</a>
+  <div class="meta">The Hacker News · News · Dec 3, 12:04 PM </div>
+  
+  <div class="badges"><span class="badge tag">malware</span><span class="badge watch">windows</span></div>
+</li><li class="card item" data-topics="ransomware" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="foxconn confirms server hack amid $15 million extortion attempt securityweek" data-published="2026-12-03T16:51:28+00:00">
+  <a class="title" href="https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/" rel="noopener noreferrer">Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</a>
+  <div class="meta">SecurityWeek · News · Dec 3, 11:51 AM </div>
+  
+  <div class="badges"><span class="badge tag">ransomware</span></div>
+</li><li class="card item" data-topics="nation-state" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="github history exposes two years of chinese espionage orders securityweek" data-published="2026-12-03T16:04:12+00:00">
+  <a class="title" href="https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/" rel="noopener noreferrer">GitHub History Exposes Two Years of Chinese Espionage Orders</a>
+  <div class="meta">SecurityWeek · News · Dec 3, 11:04 AM </div>
+  
+  <div class="badges"><span class="badge tag">nation-state</span></div>
+</li><li class="card item" data-topics="" data-sectors="healthcare" data-regulations="HIPAA" data-type="news" data-watch="0" data-search="lifestance health investigating cyberattack as attacker leaks 2 million patient records the hipaa journal" data-published="2026-12-03T15:31:40+00:00">
+  <a class="title" href="https://www.hipaajournal.com/lifestance-health-investigating-cyberattack-data-breach/" rel="noopener noreferrer">LifeStance Health Investigating Cyberattack as Attacker Leaks 2 Million Patient Records</a>
+  <div class="meta">The HIPAA Journal · News · Dec 3, 10:31 AM </div>
+  
+  <div class="badges"><span class="badge sector">healthcare</span><span class="badge reg">HIPAA</span></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="how attackers are adapting clickfix into longer attack chains bleepingcomputer" data-published="2026-12-03T15:01:11+00:00">
+  <a class="title" href="https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/" rel="noopener noreferrer">How Attackers Are Adapting ClickFix Into Longer Attack Chains</a>
+  <div class="meta">BleepingComputer · News · Dec 3, 10:01 AM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="malware" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="lunex stealer targets european hospitality firms with fake google translate extension the hacker news" data-published="2026-12-03T14:13:09+00:00">
+  <a class="title" href="https://thehackernews.com/2026/12/lunex-stealer-targets-european.html" rel="noopener noreferrer">Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension</a>
+  <div class="meta">The Hacker News · News · Dec 3, 9:13 AM </div>
+  
+  <div class="badges"><span class="badge tag">malware</span></div>
+</li><li class="card item" data-topics="phishing|vulnerability|identity" data-sectors="" data-regulations="" data-type="news" data-watch="0" data-search="how hackers exploit mfa: webinar reveals lessons from 6,000 real-world attacks the hacker news" data-published="2026-12-03T12:34:55+00:00">
+  <a class="title" href="https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html" rel="noopener noreferrer">How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks</a>
+  <div class="meta">The Hacker News · News · Dec 3, 7:34 AM </div>
+  
+  <div class="badges"><span class="badge tag">phishing</span><span class="badge tag">vulnerability</span><span class="badge tag">identity</span></div>
+</li></ul><p class="muted empty-msg" data-for="headlines" hidden>No stories match these filters.</p>
+<h2>Threat research <span class="h-count">7</span></h2>
+<ul class="list" id="research"><li class="card item" data-topics="vulnerability" data-sectors="" data-regulations="" data-type="research" data-watch="0" data-search="exposing a vulnerable keycloak server to the internet, (fri, dec 4th) sans internet storm center" data-published="2026-12-04T17:26:31+00:00">
+  <a class="title" href="https://isc.sans.edu/diary/rss/33576" rel="noopener noreferrer">Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)</a>
+  <div class="meta">SANS Internet Storm Center · Threat research · Dec 4, 12:26 PM </div>
+  
+  <div class="badges"><span class="badge tag">vulnerability</span></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="research" data-watch="0" data-search="hidden infostealers in browser extensions: a youtube campaign targeting roblox players check point research" data-published="2026-12-04T14:00:48+00:00">
+  <a class="title" href="https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/" rel="noopener noreferrer">Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players</a>
+  <div class="meta">Check Point Research · Threat research · Dec 4, 9:00 AM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="research" data-watch="0" data-search="isc stormcast for friday, december 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (fri, dec 4th) sans internet storm center" data-published="2026-12-04T02:30:12+00:00">
+  <a class="title" href="https://isc.sans.edu/diary/rss/33574" rel="noopener noreferrer">ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)</a>
+  <div class="meta">SANS Internet Storm Center · Threat research · Dec 3, 9:30 PM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="phishing" data-sectors="" data-regulations="" data-type="research" data-watch="0" data-search="the risk of consumer-to-corporate re-sent emails palo alto unit 42" data-published="2026-12-03T23:00:13+00:00">
+  <a class="title" href="https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/" rel="noopener noreferrer">The Risk of Consumer-to-Corporate Re-Sent Emails</a>
+  <div class="meta">Palo Alto Unit 42 · Threat research · Dec 3, 6:00 PM </div>
+  
+  <div class="badges"><span class="badge tag">phishing</span></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="research" data-watch="0" data-search="&#x27;yes!&#x27;: a look, a nod, and a nudge to dig deeper, (thu, dec 3rd) sans internet storm center" data-published="2026-12-03T22:54:45+00:00">
+  <a class="title" href="https://isc.sans.edu/diary/rss/33568" rel="noopener noreferrer">&#x27;Yes!&#x27;: A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)</a>
+  <div class="meta">SANS Internet Storm Center · Threat research · Dec 3, 5:54 PM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="research" data-watch="0" data-search="the good chocolate cisco talos" data-published="2026-12-03T19:00:00+00:00">
+  <a class="title" href="https://blog.talosintelligence.com/the-good-chocolate/" rel="noopener noreferrer">The Good Chocolate</a>
+  <div class="meta">Cisco Talos · Threat research · Dec 3, 2:00 PM </div>
+  
+  <div class="badges"></div>
+</li><li class="card item" data-topics="" data-sectors="" data-regulations="" data-type="research" data-watch="0" data-search="what’s new in microsoft security: december 2026 microsoft security blog" data-published="2026-12-03T17:00:00+00:00">
+  <a class="title" href="https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/" rel="noopener noreferrer">What’s new in Microsoft Security: December 2026</a>
+  <div class="meta">Microsoft Security blog · Threat research · Dec 3, 12:00 PM </div>
+  
+  <div class="badges"></div>
+</li></ul><p class="muted empty-msg" data-for="research" hidden>No stories match these filters.</p>
+<details class="health"><summary>Source status · 18 of 19 healthy</summary><table><tr><td>CISA Known Exploited Vulnerabilities</td><td><span class="badge ok">ok</span></td><td class="muted">9 new · catalog 2026.12.04</td></tr><tr><td>BleepingComputer</td><td><span class="badge ok">ok</span></td><td class="muted">15 new · newest post Dec 4</td></tr><tr><td>The Hacker News</td><td><span class="badge ok">ok</span></td><td class="muted">21 new · newest post Dec 4</td></tr><tr><td>The Record</td><td><span class="badge ok">ok</span></td><td class="muted">5 new · newest post Dec 4</td></tr><tr><td>SecurityWeek</td><td><span class="badge ok">ok</span></td><td class="muted">10 new · newest post Dec 4</td></tr><tr><td>Dark Reading</td><td><span class="badge ok">ok</span></td><td class="muted">11 new · newest post Dec 4</td></tr><tr><td>Krebs on Security</td><td><span class="badge ok">ok</span></td><td class="muted">0 new · newest post Dec 2</td></tr><tr><td>Ars Technica Security</td><td><span class="badge ok">ok</span></td><td class="muted">2 new · newest post Dec 3</td></tr><tr><td>The HIPAA Journal</td><td><span class="badge ok">ok</span></td><td class="muted">5 new · newest post Dec 4</td></tr><tr><td>Microsoft Security blog</td><td><span class="badge ok">ok</span></td><td class="muted">2 new · newest post Dec 3</td></tr><tr><td>Cisco Talos</td><td><span class="badge ok">ok</span></td><td class="muted">2 new · newest post Dec 3</td></tr><tr><td>Palo Alto Unit 42</td><td><span class="badge ok">ok</span></td><td class="muted">2 new · newest post Dec 3</td></tr><tr><td>Check Point Research</td><td><span class="badge ok">ok</span></td><td class="muted">1 new · newest post Dec 4</td></tr><tr><td>Sophos News</td><td><span class="badge danger">error</span></td><td class="muted">HTTPSConnectionPool(host=&#x27;www.sophos.com&#x27;, port=443): Read timed out. (read timeout=20)</td></tr><tr><td>Kaspersky Securelist</td><td><span class="badge ok">ok</span></td><td class="muted">1 new · newest post Dec 3</td></tr><tr><td>ESET WeLiveSecurity</td><td><span class="badge ok">ok</span></td><td class="muted">0 new · newest post Nov 19</td></tr><tr><td>SANS Internet Storm Center</td><td><span class="badge ok">ok</span></td><td class="muted">6 new · newest post Dec 4</td></tr><tr><td>UK NCSC</td><td><span class="badge ok">ok</span></td><td class="muted">1 new · newest post Dec 3</td></tr><tr><td>Schneier on Security</td><td><span class="badge ok">ok</span></td><td class="muted">3 new · newest post Dec 4</td></tr></table><p class="hint">"Stale" means the newest post in a feed is more than 30 days old: the feed address may have changed.</p></details>
+</main>
+<footer>
+  <p>Built by Shanna Staartjes. Headlines link to the original sources; summaries are not republished.
+  Vulnerability data: CISA Known Exploited Vulnerabilities catalog. Sector and regulation tags are keyword-based hints, not compliance advice.</p>
+</footer>
+<script type="application/json" id="profiles-data">[{"name": "Healthcare / HIPAA", "match": "any", "watch": false, "q": "", "topics": [], "sectors": ["healthcare"], "regulations": ["HIPAA"], "types": []}, {"name": "Payments / PCI DSS", "match": "any", "watch": false, "q": "", "topics": [], "sectors": ["finance", "retail/e-commerce"], "regulations": ["PCI DSS"], "types": []}, {"name": "GRC and compliance", "match": "any", "watch": false, "q": "", "topics": [], "sectors": [], "regulations": ["HIPAA", "PCI DSS", "GDPR", "SEC disclosure", "NIST / CMMC / FedRAMP", "ISO 27001 / SOC 2", "NIS2 / DORA", "privacy laws (US)", "breach notification"], "types": []}, {"name": "SOC analyst", "match": "any", "watch": false, "q": "", "topics": ["malware", "phishing", "ransomware", "identity"], "sectors": [], "regulations": [], "types": []}, {"name": "Microsoft 365 admin", "match": "any", "watch": false, "q": "", "topics": ["cloud/M365", "identity"], "sectors": [], "regulations": [], "types": []}, {"name": "Vulnerability management", "match": "any", "watch": false, "q": "", "topics": ["vulnerability"], "sectors": [], "regulations": [], "types": []}, {"name": "Public sector and education", "match": "any", "watch": false, "q": "", "topics": [], "sectors": ["government", "education"], "regulations": ["NIST / CMMC / FedRAMP"], "types": []}, {"name": "Threat research only", "match": "any", "watch": false, "q": "", "topics": [], "sectors": [], "regulations": [], "types": ["research"]}]</script>
+<script src="../app.js"></script>
+</body>
+</html>
