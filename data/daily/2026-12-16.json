@@ -1,0 +1,984 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "id": "69e90b72d2395b69",
+      "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+      "link": "https://isc.sans.edu/diary/rss/33630",
+      "source": "SANS Internet Storm Center",
+      "type": "research",
+      "published": "2026-12-16T04:25:11+00:00",
+      "tags": [],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "69aa693c4a92cd92",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Krebs on Security",
+      "type": "news",
+      "published": "2026-12-16T03:00:29+00:00",
+      "tags": [
+        "vulnerability"
+      ],
+      "sectors": [
+        "government"
+      ],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "0a626900c90abb50",
+      "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
+      "link": "https://isc.sans.edu/diary/rss/33628",
+      "source": "SANS Internet Storm Center",
+      "type": "research",
+      "published": "2026-12-16T00:11:40+00:00",
+      "tags": [],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "8909b3729689f07f",
+      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+      "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+      "source": "Dark Reading",
+      "type": "news",
+      "published": "2026-12-15T22:27:20+00:00",
+      "tags": [
+        "ransomware",
+        "malware"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "0197306210e4a9fc",
+      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+      "source": "Dark Reading",
+      "type": "news",
+      "published": "2026-12-15T22:06:45+00:00",
+      "tags": [
+        "malware"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "3f511570b6721948",
+      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+      "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+      "source": "Dark Reading",
+      "type": "news",
+      "published": "2026-12-15T21:06:58+00:00",
+      "tags": [
+        "cloud/M365",
+        "vulnerability"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": [
+        "microsoft 365",
+        "cisco"
+      ]
+    },
+    {
+      "id": "7f77e5282aa9906c",
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "published": "2026-12-15T20:53:52+00:00",
+      "tags": [
+        "data breach"
+      ],
+      "sectors": [
+        "retail/e-commerce"
+      ],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "e4e134e751d40fb4",
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "published": "2026-12-15T20:00:03+00:00",
+      "tags": [
+        "malware"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "3c273fc18a9a8126",
+      "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
+      "link": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
+      "source": "The Record",
+      "type": "news",
+      "published": "2026-12-15T19:31:00+00:00",
+      "tags": [],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "1e180cdf360c5bcc",
+      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+      "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+      "source": "Microsoft Security blog",
+      "type": "research",
+      "published": "2026-12-15T19:15:00+00:00",
+      "tags": [],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "2616cecad4bd100c",
+      "title": "International Law Enforcement Operation Disrupts Akira Ransomware Group",
+      "link": "https://www.hipaajournal.com/akira-ransomware-group-disruption/",
+      "source": "The HIPAA Journal",
+      "type": "news",
+      "published": "2026-12-15T19:11:03+00:00",
+      "tags": [
+        "ransomware"
+      ],
+      "sectors": [],
+      "regulations": [
+        "HIPAA"
+      ],
+      "watch": []
+    },
+    {
+      "id": "5707298eb35a862e",
+      "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+      "link": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+      "source": "The Record",
+      "type": "news",
+      "published": "2026-12-15T18:26:00+00:00",
+      "tags": [
+        "data breach"
+      ],
+      "sectors": [
+        "finance"
+      ],
+      "regulations": [
+        "SEC disclosure"
+      ],
+      "watch": []
+    },
+    {
+      "id": "49454a89d2f7939f",
+      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+      "source": "Dark Reading",
+      "type": "news",
+      "published": "2026-12-15T17:46:26+00:00",
+      "tags": [
+        "vulnerability"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "0d8b99495a9173d4",
+      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+      "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+      "source": "SecurityWeek",
+      "type": "news",
+      "published": "2026-12-15T17:26:33+00:00",
+      "tags": [
+        "phishing"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "6365dda8e96289fe",
+      "title": "Praxis EMR Listed by Three Threat Groups; Three More Ransomware Attacks Confirmed",
+      "link": "https://www.hipaajournal.com/southwest-orthopedic-praxis-emr-green-clinic-greater-mental-health-ny-data-breaches/",
+      "source": "The HIPAA Journal",
+      "type": "news",
+      "published": "2026-12-15T17:15:59+00:00",
+      "tags": [
+        "ransomware"
+      ],
+      "sectors": [
+        "healthcare"
+      ],
+      "regulations": [
+        "HIPAA"
+      ],
+      "watch": []
+    },
+    {
+      "id": "a860b38e9ded3941",
+      "title": "Aurascape Raises $55 Million in Series B Funding",
+      "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
+      "source": "SecurityWeek",
+      "type": "news",
+      "published": "2026-12-15T16:32:56+00:00",
+      "tags": [],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "9381a719dcc65228",
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "source": "The Hacker News",
+      "type": "news",
+      "published": "2026-12-15T16:22:43+00:00",
+      "tags": [
+        "vulnerability",
+        "data breach"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "c1466c122467fb4e",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "published": "2026-12-15T16:18:25+00:00",
+      "tags": [
+        "phishing",
+        "cloud/M365"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": [
+        "microsoft 365"
+      ]
+    },
+    {
+      "id": "16dcfae38f7ede32",
+      "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+      "link": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+      "source": "The Record",
+      "type": "news",
+      "published": "2026-12-15T16:11:00+00:00",
+      "tags": [],
+      "sectors": [
+        "healthcare"
+      ],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "5276f906dc4f2ced",
+      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "source": "The Hacker News",
+      "type": "news",
+      "published": "2026-12-15T16:10:25+00:00",
+      "tags": [],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "e9f6f05f076a033e",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "published": "2026-12-15T16:00:30+00:00",
+      "tags": [
+        "vulnerability",
+        "data breach",
+        "identity"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "7cc3ce0222e289e1",
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "published": "2026-12-15T15:01:11+00:00",
+      "tags": [
+        "identity"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "f494f82dd37534fa",
+      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+      "link": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+      "source": "Palo Alto Unit 42",
+      "type": "research",
+      "published": "2026-12-15T15:00:08+00:00",
+      "tags": [
+        "malware"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "16cdedc1bf5df620",
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "source": "The Hacker News",
+      "type": "news",
+      "published": "2026-12-15T14:27:17+00:00",
+      "tags": [],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "170308b97a45ad56",
+      "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
+      "link": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+      "source": "The Record",
+      "type": "news",
+      "published": "2026-12-15T14:05:00+00:00",
+      "tags": [],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "690619d9124cdb40",
+      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+      "link": "https://isc.sans.edu/diary/rss/33626",
+      "source": "SANS Internet Storm Center",
+      "type": "research",
+      "published": "2026-12-15T13:33:19+00:00",
+      "tags": [
+        "vulnerability"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "ae7a8329b53b494b",
+      "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+      "link": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+      "source": "SecurityWeek",
+      "type": "news",
+      "published": "2026-12-15T13:24:51+00:00",
+      "tags": [
+        "data breach"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "8a77b937d97208c0",
+      "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+      "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+      "source": "SecurityWeek",
+      "type": "news",
+      "published": "2026-12-15T13:19:29+00:00",
+      "tags": [],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "46a428503bb9ebdb",
+      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+      "source": "Dark Reading",
+      "type": "news",
+      "published": "2026-12-15T13:00:00+00:00",
+      "tags": [],
+      "sectors": [
+        "government",
+        "manufacturing"
+      ],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "1220cfd79b00df9c",
+      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+      "link": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+      "source": "SecurityWeek",
+      "type": "news",
+      "published": "2026-12-15T12:54:33+00:00",
+      "tags": [],
+      "sectors": [
+        "manufacturing"
+      ],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "d1fe99877d8e0d23",
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "source": "The Hacker News",
+      "type": "news",
+      "published": "2026-12-15T12:40:00+00:00",
+      "tags": [
+        "phishing",
+        "malware"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "62d3a9ee5217b02e",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "source": "The Hacker News",
+      "type": "news",
+      "published": "2026-12-15T12:35:00+00:00",
+      "tags": [
+        "vulnerability",
+        "AI"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "f752ef55a44e5da3",
+      "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+      "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+      "source": "SecurityWeek",
+      "type": "news",
+      "published": "2026-12-15T12:28:46+00:00",
+      "tags": [
+        "vulnerability"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": [
+        "chrome"
+      ]
+    },
+    {
+      "id": "44ad4690a7ff2106",
+      "title": "AI Recovers Typing from Audio",
+      "link": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+      "source": "Schneier on Security",
+      "type": "analysis",
+      "published": "2026-12-15T12:03:49+00:00",
+      "tags": [],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "915e23b8c0238888",
+      "title": "Webinar Today: Testing and Verifying AI Agents",
+      "link": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
+      "source": "SecurityWeek",
+      "type": "news",
+      "published": "2026-12-15T12:00:00+00:00",
+      "tags": [],
+      "sectors": [],
+      "regulations": [
+        "ISO 27001 / SOC 2"
+      ],
+      "watch": []
+    },
+    {
+      "id": "33604c24ff84d87b",
+      "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+      "link": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+      "source": "SecurityWeek",
+      "type": "news",
+      "published": "2026-12-15T11:37:57+00:00",
+      "tags": [
+        "malware"
+      ],
+      "sectors": [
+        "government"
+      ],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "6526e4831961248b",
+      "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+      "link": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+      "source": "SecurityWeek",
+      "type": "news",
+      "published": "2026-12-15T11:29:22+00:00",
+      "tags": [
+        "ransomware"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "dea2d5ad73ace1e2",
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "published": "2026-12-15T11:14:19+00:00",
+      "tags": [],
+      "sectors": [
+        "retail/e-commerce"
+      ],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "62a49de440a9f865",
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "source": "The Hacker News",
+      "type": "news",
+      "published": "2026-12-15T11:00:00+00:00",
+      "tags": [],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "8dbcbed4e62600db",
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "published": "2026-12-15T09:54:27+00:00",
+      "tags": [],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "97523fa24044ab8c",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "source": "The Hacker News",
+      "type": "news",
+      "published": "2026-12-15T09:27:30+00:00",
+      "tags": [
+        "vulnerability",
+        "data breach"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "6829266d36425b5e",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "published": "2026-12-15T08:55:30+00:00",
+      "tags": [
+        "vulnerability",
+        "malware"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "57efae06bb9a102d",
+      "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+      "link": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
+      "source": "Kaspersky Securelist",
+      "type": "research",
+      "published": "2026-12-15T08:48:06+00:00",
+      "tags": [
+        "phishing",
+        "nation-state"
+      ],
+      "sectors": [],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "31a031ca91e8cd02",
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "source": "BleepingComputer",
+      "type": "news",
+      "published": "2026-12-15T08:47:51+00:00",
+      "tags": [],
+      "sectors": [],
+      "regulations": [],
+      "watch": [
+        "windows"
+      ]
+    },
+    {
+      "id": "c3ab90fb3a92f57c",
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "source": "The Hacker News",
+      "type": "news",
+      "published": "2026-12-15T08:46:42+00:00",
+      "tags": [
+        "identity"
+      ],
+      "sectors": [
+        "finance"
+      ],
+      "regulations": [],
+      "watch": []
+    },
+    {
+      "id": "5053fe584bca6d4b",
+      "title": "Healthcare Data Breach Statistics – Updated for 2026",
+      "link": "https://www.hipaajournal.com/healthcare-data-breach-statistics/",
+      "source": "The HIPAA Journal",
+      "type": "news",
+      "published": "2026-12-15T07:30:48+00:00",
+      "tags": [
+        "data breach"
+      ],
+      "sectors": [
+        "healthcare"
+      ],
+      "regulations": [
+        "HIPAA"
+      ],
+      "watch": []
+    },
+    {
+      "id": "6c01c9218dea704d",
+      "title": "HIPAA Violation Cases: Types & Consequences",
+      "link": "https://www.hipaajournal.com/hipaa-violation-cases/",
+      "source": "The HIPAA Journal",
+      "type": "news",
+      "published": "2026-12-14T23:17:33+00:00",
+      "tags": [
+        "data breach"
+      ],
+      "sectors": [],
+      "regulations": [
+        "HIPAA"
+      ],
+      "watch": []
+    }
+  ],
+  "kev": [
+    {
+      "cve": "CVE-2026-142119",
+      "vendor": "ONLYOFFICE",
+      "product": "Workspace",
+      "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "added": "2026-12-15",
+      "due": "2026-12-18",
+      "ransomware": false,
+      "watch": []
+    },
+    {
+      "cve": "CVE-2026-123903",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter Server",
+      "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "added": "2026-12-15",
+      "due": "2026-12-18",
+      "ransomware": false,
+      "watch": []
+    },
+    {
+      "cve": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+      "description": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "added": "2026-12-11",
+      "due": "2026-12-14",
+      "ransomware": false,
+      "watch": []
+    },
+    {
+      "cve": "CVE-2026-147577",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+      "description": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "added": "2026-12-10",
+      "due": "2026-12-13",
+      "ransomware": false,
+      "watch": [
+        "fortinet"
+      ]
+    },
+    {
+      "cve": "CVE-2026-136858",
+      "vendor": "JetBrains",
+      "product": "TeamCity",
+      "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+      "description": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "added": "2026-12-10",
+      "due": "2026-12-13",
+      "ransomware": false,
+      "watch": []
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+      "description": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "added": "2026-12-10",
+      "due": "2026-12-13",
+      "ransomware": false,
+      "watch": [
+        "windows"
+      ]
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "vendor": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+      "description": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "added": "2026-12-10",
+      "due": "2026-12-24",
+      "ransomware": false,
+      "watch": [
+        "palo alto"
+      ]
+    },
+    {
+      "cve": "CVE-2026-52910",
+      "vendor": "Linux",
+      "product": "Kernel",
+      "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "description": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "added": "2026-12-09",
+      "due": "2026-12-12",
+      "ransomware": false,
+      "watch": []
+    },
+    {
+      "cve": "CVE-2026-23871",
+      "vendor": "Meta Platforms",
+      "product": "WhatsApp",
+      "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+      "description": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "added": "2026-12-09",
+      "due": "2026-12-23",
+      "ransomware": false,
+      "watch": []
+    },
+    {
+      "cve": "CVE-2026-145717",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "added": "2026-12-09",
+      "due": "2026-12-12",
+      "ransomware": false,
+      "watch": []
+    },
+    {
+      "cve": "CVE-2026-144435",
+      "vendor": "F5",
+      "product": "AI Guardrails and Red Team",
+      "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "added": "2026-12-09",
+      "due": "2026-12-23",
+      "ransomware": false,
+      "watch": []
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "name": "Microsoft .NET Framework Code Injection Vulnerability",
+      "description": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "added": "2026-12-09",
+      "due": "2026-12-12",
+      "ransomware": true,
+      "watch": []
+    },
+    {
+      "cve": "CVE-2026-131530",
+      "vendor": "Cisco",
+      "product": "Secure Email Gateway",
+      "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "added": "2026-12-09",
+      "due": "2026-12-12",
+      "ransomware": false,
+      "watch": [
+        "cisco"
+      ]
+    }
+  ],
+  "health": [
+    {
+      "id": "cisa-kev",
+      "name": "CISA Known Exploited Vulnerabilities",
+      "status": "ok",
+      "items": 13,
+      "catalog_version": "2026.12.15"
+    },
+    {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "status": "ok",
+      "items": 15,
+      "newest": "2026-12-15T20:53:52+00:00"
+    },
+    {
+      "id": "the-hacker-news",
+      "name": "The Hacker News",
+      "status": "ok",
+      "items": 19,
+      "newest": "2026-12-15T16:22:43+00:00"
+    },
+    {
+      "id": "the-record",
+      "name": "The Record",
+      "status": "ok",
+      "items": 5,
+      "newest": "2026-12-15T19:31:00+00:00"
+    },
+    {
+      "id": "securityweek",
+      "name": "SecurityWeek",
+      "status": "ok",
+      "items": 10,
+      "newest": "2026-12-15T17:26:33+00:00"
+    },
+    {
+      "id": "dark-reading",
+      "name": "Dark Reading",
+      "status": "ok",
+      "items": 8,
+      "newest": "2026-12-15T22:27:20+00:00"
+    },
+    {
+      "id": "krebs",
+      "name": "Krebs on Security",
+      "status": "ok",
+      "items": 1,
+      "newest": "2026-12-16T03:00:29+00:00"
+    },
+    {
+      "id": "ars-security",
+      "name": "Ars Technica Security",
+      "status": "ok",
+      "items": 1,
+      "newest": "2026-12-14T21:38:06+00:00"
+    },
+    {
+      "id": "hipaa-journal",
+      "name": "The HIPAA Journal",
+      "status": "ok",
+      "items": 6,
+      "newest": "2026-12-15T19:11:03+00:00"
+    },
+    {
+      "id": "microsoft-security-blog",
+      "name": "Microsoft Security blog",
+      "status": "ok",
+      "items": 2,
+      "newest": "2026-12-15T19:15:00+00:00"
+    },
+    {
+      "id": "talos",
+      "name": "Cisco Talos",
+      "status": "ok",
+      "items": 0,
+      "newest": "2026-12-11T01:30:30+00:00"
+    },
+    {
+      "id": "unit42",
+      "name": "Palo Alto Unit 42",
+      "status": "ok",
+      "items": 2,
+      "newest": "2026-12-15T15:00:08+00:00"
+    },
+    {
+      "id": "checkpoint-research",
+      "name": "Check Point Research",
+      "status": "ok",
+      "items": 0,
+      "newest": "2026-12-10T15:38:28+00:00"
+    },
+    {
+      "id": "sophos",
+      "name": "Sophos News",
+      "status": "error",
+      "items": 0,
+      "error": "HTTPSConnectionPool(host='www.sophos.com', port=443): Read timed out. (read timeout=20)"
+    },
+    {
+      "id": "securelist",
+      "name": "Kaspersky Securelist",
+      "status": "ok",
+      "items": 2,
+      "newest": "2026-12-15T08:48:06+00:00"
+    },
+    {
+      "id": "welivesecurity",
+      "name": "ESET WeLiveSecurity",
+      "status": "ok",
+      "items": 0,
+      "newest": "2026-11-19T08:00:00+00:00"
+    },
+    {
+      "id": "sans-isc",
+      "name": "SANS Internet Storm Center",
+      "status": "ok",
+      "items": 5,
+      "newest": "2026-12-16T04:25:11+00:00"
+    },
+    {
+      "id": "ncsc-uk",
+      "name": "UK NCSC",
+      "status": "ok",
+      "items": 0,
+      "newest": "2026-12-09T12:00:00+00:00"
+    },
+    {
+      "id": "schneier",
+      "name": "Schneier on Security",
+      "status": "ok",
+      "items": 3,
+      "newest": "2026-12-15T12:03:49+00:00"
+    }
+  ],
+  "generated_at": "2026-12-16T05:01:16.677651+00:00"
+}
